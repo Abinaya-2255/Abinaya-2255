@@ -1,9 +1,7 @@
 <div align="center">
 
-<!-- Futuristic Purple Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:7e22ce,100:c084fc&height=200&section=header&text=Abinaya%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UI%2FUX%20Designer%20%E2%80%A2%20Frontend%20Builder%20%E2%80%A2%20CS%20'26&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:7e22ce,100:c084fc&height=200&section=header&text=Abinaya%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UI%2FUX%20Designer%20%E2%80%A2%20CS%20'26&descAlignY=60&descSize=16" width="100%" />
 
-<!-- Pill Action Buttons -->
 <a href="https://portfolio-abby-design.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
@@ -18,63 +16,62 @@
 
 <br/>
 
-### ✨ About Me
+### About
 
-Every interaction is an opportunity to make technology simpler, clearer, and more effortless. As a **UI/UX Designer** with a **Computer Science** background, I bridge thoughtful design systems with functional frontend code—turning complex user needs into clean, intuitive digital experiences.
+Designing interfaces that feel effortless. I pair UI/UX craft with a Computer Science foundation and AI-assisted workflows—taking ideas from raw wireframes to live, responsive products.
 
 <br/>
 
-### 🛠 Design & Tech Stack
+### Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=figma,webflow,react,js,html,css,tailwind,python,nodejs,git,github,vercel,netlify,vscode&perline=7&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=figma,webflow,react,tailwind,js,html,css,python,git,github,vercel,netlify&perline=6&theme=dark" />
 </div>
 
 <br/>
 
-### 🚀 Featured Projects
+### Selected Builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧶 Twisted Threads</h4>
-      <p>Live e-commerce storefront for a handmade crochet brand featuring a clean shopping flow and an intuitive admin dashboard.</p>
-      <img src="https://img.shields.io/badge/Live_Client_Site-9333EA?style=flat-square" />
+      <h4>Twisted Threads</h4>
+      <p>Live e-commerce storefront and admin dashboard built for a handmade crochet brand.</p>
+      <img src="https://img.shields.io/badge/Live%20Site-9333EA?style=flat-square" />
       <img src="https://img.shields.io/badge/E--Commerce-1F2937?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>🧠 AI Transparency + Memory</h4>
-      <p>Interactive AI assistant concept that surfaces what shaped a response, with controls to inspect, edit, or exclude saved memories.</p>
-      <img src="https://img.shields.io/badge/Interactive_Prototype-9333EA?style=flat-square" />
-      <img src="https://img.shields.io/badge/AI_UX-1F2937?style=flat-square" />
+      <h4>AI Transparency + Memory</h4>
+      <p>Interactive concept surfacing what shapes an AI response, with controls to inspect or exclude saved memories.</p>
+      <img src="https://img.shields.io/badge/Prototype-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI%20UX-1F2937?style=flat-square" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 Social Sync</h4>
-      <p>Multi-brand social media management web app with an integrated AI caption studio and collaborative team workspaces.</p>
-      <img src="https://img.shields.io/badge/Deployed_Web_App-9333EA?style=flat-square" />
-      <img src="https://img.shields.io/badge/SaaS_UI-1F2937?style=flat-square" />
+      <h4>Social Sync</h4>
+      <p>Multi-brand content planner featuring an AI caption studio and collaborative team workspaces.</p>
+      <img src="https://img.shields.io/badge/Web%20App-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/SaaS%20UI-1F2937?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h4>🏥 CURA & IntelliChat</h4>
-      <p>A 4-page responsive healthcare React app and a cyber-grid glassmorphic AI concierge built with Flask & Ollama.</p>
-      <img src="https://img.shields.io/badge/React_%2B_Tailwind-9333EA?style=flat-square" />
-      <img src="https://img.shields.io/badge/Flask_%2B_AI-1F2937?style=flat-square" />
+      <h4>CURA & IntelliChat</h4>
+      <p>4-page responsive healthcare React app and a cyber-grid AI concierge powered by Flask.</p>
+      <img src="https://img.shields.io/badge/React-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/Flask-1F2937?style=flat-square" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-### 💼 Experience
+### Experience
 
-* **Fokxx** — *UI/UX Design Intern* (3 mos): End-to-end wireframes to high-fidelity prototypes across healthcare, e-commerce, wellness, and immersive domains.
-* **Pixel Cognitix** — *UI/UX Designer* (1 mo): Designed healthcare interfaces, including a Thyrocare app concept focused on accessibility and visual consistency.
-* **Codetech IT Solutions** — *UI/UX Intern* (1 mo): Redesigned landing pages with a focus on information hierarchy and conversion-driven responsive layouts.
-* **Focomate** — *Webflow Intern* (15 days): Built and structured responsive marketing websites in Webflow.
+* **Fokxx** · *UI/UX Design Intern* — Shipped high-fidelity prototypes across healthcare, e-commerce, and wellness.
+* **Pixel Cognitix** · *UI/UX Designer* — Crafted accessible healthcare interfaces, including a Thyrocare app concept.
+* **Codetech IT Solutions** · *UI/UX Intern* — Redesigned landing pages for clearer hierarchy and conversion.
+* **Focomate** · *Webflow Intern* — Built responsive marketing sites structured for cross-device clarity.
 
 <br/>
 
-<!-- Matching Purple Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:7e22ce,100:c084fc&height=100&section=footer" width="100%" />
