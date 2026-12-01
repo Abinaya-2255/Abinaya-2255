@@ -1,49 +1,80 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=28&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=650&lines=ABINAYA+S+%E2%80%94+UI%2FUX+DESIGNER;DESIGN+SYSTEMS+%2B+FRONTEND+BUILDER;TURNING+COMPLEXITY+INTO+CLARITY" alt="Abinaya S" />
+<!-- Futuristic Purple Gradient Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:7e22ce,100:c084fc&height=200&section=header&text=Abinaya%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UI%2FUX%20Designer%20%E2%80%A2%20Frontend%20Builder%20%E2%80%A2%20CS%20'26&descAlignY=60&descSize=16" width="100%" />
 
-<br/>
-
-<a href="https://portfolio-abby-design.netlify.app/"><code>↗ PORTFOLIO</code></a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/abinaya-sreedharan"><code>↗ LINKEDIN</code></a> &nbsp;·&nbsp;
-<a href="mailto:abinayasreedharan22@gmail.com"><code>↗ EMAIL</code></a>
+<!-- Pill Action Buttons -->
+<a href="https://portfolio-abby-design.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/abinaya-sreedharan">
+  <img src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=C084FC" />
+</a>
+<a href="mailto:abinayasreedharan22@gmail.com">
+  <img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=4ADE80" />
+</a>
 
 </div>
 
----
+<br/>
 
-### `01` SELECTED WORK
+### ✨ About Me
 
-| Project | Type | Focus |
-| :--- | :--- | :--- |
-| **Twisted Threads** | `Live Client Site` | E-commerce storefront & intuitive admin dashboard for a handmade crochet brand |
-| **AI Transparency + Memory** | `Interactive Prototype` | AI interface surfacing response lineage with controls to inspect, edit, or exclude memories |
-| **Social Sync** | `Deployed Web App` | Multi-brand content planner featuring an AI caption studio & team workspaces |
-| **CURA Medical Group** | `Frontend Build` | 4-page responsive healthcare web app built with React, Vite & Tailwind CSS |
-| **IntelliChat (CORE-AI)** | `AI Concierge` | Cyber-grid glassmorphic AI assistant powered by Flask & local Ollama Phi-3 |
+Every interaction is an opportunity to make technology simpler, clearer, and more effortless. As a **UI/UX Designer** with a **Computer Science** background, I bridge thoughtful design systems with functional frontend code—turning complex user needs into clean, intuitive digital experiences.
 
----
+<br/>
 
-### `02` EXPERIENCE
+### 🛠 Design & Tech Stack
 
-* **Fokxx** — *UI/UX Design Intern* (`3 mos`)  
-  Wireframes to high-fidelity prototypes across healthcare, e-commerce, wellness & immersive domains.
-* **Pixel Cognitix** — *UI/UX Designer* (`1 mo`)  
-  Healthcare interfaces & Thyrocare app concept focused on accessibility and visual consistency.
-* **Codetech IT Solutions** — *UI/UX Intern* (`1 mo`)  
-  Conversion-focused landing page redesigns, information hierarchy & component-based layouts.
-* **Focomate** — *Webflow Intern* (`15 days`)  
-  Responsive marketing websites structured for visual clarity across viewports in Webflow.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=figma,webflow,react,js,html,css,tailwind,python,nodejs,git,github,vercel,netlify,vscode&perline=7&theme=dark" />
+</div>
 
----
+<br/>
 
-### `03` STACK & WORKFLOW
+### 🚀 Featured Projects
 
-```json
-{
-  "ux_craft":    ["User Flows", "Information Architecture", "Wireframing", "Design Systems"],
-  "design":      ["Figma", "Framer", "Webflow", "Miro", "Prototyping"],
-  "frontend":    ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
-  "ai_workflow": ["Cursor", "Antigravity", "Claude", "ChatGPT"],
-  "ship":        ["GitHub", "Vercel", "Netlify"]
-}
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧶 Twisted Threads</h4>
+      <p>Live e-commerce storefront for a handmade crochet brand featuring a clean shopping flow and an intuitive admin dashboard.</p>
+      <img src="https://img.shields.io/badge/Live_Client_Site-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/E--Commerce-1F2937?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 AI Transparency + Memory</h4>
+      <p>Interactive AI assistant concept that surfaces what shaped a response, with controls to inspect, edit, or exclude saved memories.</p>
+      <img src="https://img.shields.io/badge/Interactive_Prototype-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI_UX-1F2937?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 Social Sync</h4>
+      <p>Multi-brand social media management web app with an integrated AI caption studio and collaborative team workspaces.</p>
+      <img src="https://img.shields.io/badge/Deployed_Web_App-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/SaaS_UI-1F2937?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏥 CURA & IntelliChat</h4>
+      <p>A 4-page responsive healthcare React app and a cyber-grid glassmorphic AI concierge built with Flask & Ollama.</p>
+      <img src="https://img.shields.io/badge/React_%2B_Tailwind-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/Flask_%2B_AI-1F2937?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### 💼 Experience
+
+* **Fokxx** — *UI/UX Design Intern* (3 mos): End-to-end wireframes to high-fidelity prototypes across healthcare, e-commerce, wellness, and immersive domains.
+* **Pixel Cognitix** — *UI/UX Designer* (1 mo): Designed healthcare interfaces, including a Thyrocare app concept focused on accessibility and visual consistency.
+* **Codetech IT Solutions** — *UI/UX Intern* (1 mo): Redesigned landing pages with a focus on information hierarchy and conversion-driven responsive layouts.
+* **Focomate** — *Webflow Intern* (15 days): Built and structured responsive marketing websites in Webflow.
+
+<br/>
+
+<!-- Matching Purple Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:7e22ce,100:c084fc&height=100&section=footer" width="100%" />
