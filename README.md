@@ -18,15 +18,19 @@
 
 ### About
 
-Designing interfaces that feel effortless. I pair UI/UX craft with a Computer Science foundation and AI-assisted workflows—taking ideas from raw wireframes to live, responsive products.
+Designing interfaces that feel effortless. I pair UI/UX craft with a Computer Science foundation and AI assisted workflows, taking ideas from raw wireframes to live, responsive products.
 
 <br/>
 
 ### Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=figma,webflow,react,tailwind,js,html,css,python,git,github,vercel,netlify&perline=6&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=figma,webflow,github,vercel,netlify&perline=5&theme=dark" />
 </div>
+
+<p align="center">
+  <code>Figma</code> · <code>Framer</code> · <code>Webflow</code> · <code>Miro</code> · <code>Cursor</code> · <code>Antigravity</code> · <code>Claude</code> · <code>ChatGPT</code> · <code>GitHub</code> · <code>Vercel</code> · <code>Netlify</code>
+</p>
 
 <br/>
 
@@ -36,9 +40,9 @@ Designing interfaces that feel effortless. I pair UI/UX craft with a Computer Sc
   <tr>
     <td width="50%" valign="top">
       <h4>Twisted Threads</h4>
-      <p>Live e-commerce storefront and admin dashboard built for a handmade crochet brand.</p>
+      <p>Live eCommerce storefront and admin dashboard built for a handmade crochet brand.</p>
       <img src="https://img.shields.io/badge/Live%20Site-9333EA?style=flat-square" />
-      <img src="https://img.shields.io/badge/E--Commerce-1F2937?style=flat-square" />
+      <img src="https://img.shields.io/badge/eCommerce-1F2937?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4>AI Transparency + Memory</h4>
@@ -50,15 +54,15 @@ Designing interfaces that feel effortless. I pair UI/UX craft with a Computer Sc
   <tr>
     <td width="50%" valign="top">
       <h4>Social Sync</h4>
-      <p>Multi-brand content planner featuring an AI caption studio and collaborative team workspaces.</p>
+      <p>Multi brand content planner featuring an AI caption studio and collaborative team workspaces.</p>
       <img src="https://img.shields.io/badge/Web%20App-9333EA?style=flat-square" />
       <img src="https://img.shields.io/badge/SaaS%20UI-1F2937?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4>CURA & IntelliChat</h4>
-      <p>4-page responsive healthcare React app and a cyber-grid AI concierge powered by Flask.</p>
-      <img src="https://img.shields.io/badge/React-9333EA?style=flat-square" />
-      <img src="https://img.shields.io/badge/Flask-1F2937?style=flat-square" />
+      <p>4 page responsive healthcare web app and a cyber grid AI concierge built with modern frontend workflows.</p>
+      <img src="https://img.shields.io/badge/Healthcare%20UI-9333EA?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI%20Concierge-1F2937?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -67,10 +71,10 @@ Designing interfaces that feel effortless. I pair UI/UX craft with a Computer Sc
 
 ### Experience
 
-* **Fokxx** · *UI/UX Design Intern* — Shipped high-fidelity prototypes across healthcare, e-commerce, and wellness.
-* **Pixel Cognitix** · *UI/UX Designer* — Crafted accessible healthcare interfaces, including a Thyrocare app concept.
-* **Codetech IT Solutions** · *UI/UX Intern* — Redesigned landing pages for clearer hierarchy and conversion.
-* **Focomate** · *Webflow Intern* — Built responsive marketing sites structured for cross-device clarity.
+* **Fokxx** · *UI/UX Design Intern* | Shipped high fidelity prototypes across healthcare, eCommerce, and wellness.
+* **Pixel Cognitix** · *UI/UX Designer* | Crafted accessible healthcare interfaces, including a Thyrocare app concept.
+* **Codetech IT Solutions** · *UI/UX Intern* | Redesigned landing pages for clearer hierarchy and conversion.
+* **Focomate** · *Webflow Intern* | Built responsive marketing sites structured for cross device clarity.
 
 <br/>
 
